@@ -1,0 +1,8 @@
+STUDENT GRADE REPORT
+=====================
+John - Score: 95 - Grade: A
+Ada - Score: 91 - Grade: A
+Chi - Score: 85 - Grade: B
+Tolu - Score: 78 - Grade: C
+Emeka - Score: 64 - Grade: D
+Mary - Score: 55 - Grade: F
