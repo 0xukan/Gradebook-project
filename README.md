@@ -28,5 +28,7 @@ Project Files
 
 How to Run:
 python gradebook.py students.csv
-Author
+
+Author:
+
 Gabriel Olim
