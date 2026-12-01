@@ -26,7 +26,7 @@ Project Files
 • students.csv – Student dataset.
 • report.txt – Generated grade report.
 
-How to Run
+How to Run:
 python gradebook.py students.csv
 Author
 Gabriel Olim
